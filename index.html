@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishna Raghav, Video Editor and Graphic Designer</title>
+<meta name="claude:search" content="A black and orange video editing portfolio for Krishna Raghav with AI, UGC, long and short video sections, work experience and contact details. A 3D particle background changes shape as you scroll.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a14;--panel:#17152a;--ink:#f4f1ff;--soft:#aaa4c6;--play:#ff4d8d;--c1:#b9a7ff;--c2:#ffc857;--c3:#5ee6b5;--c4:#ff4d8d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}a:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;padding:14px}
+nav a{text-decoration:none;font-weight:700}nav a:hover{color:var(--play)}
+header{min-height:80vh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 80% 30%,#4a2a9c88,transparent 45%),radial-gradient(circle at 10% 80%,#ff4d8d44,transparent 40%)}
+#tc{color:var(--play);font-weight:700;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(3.5rem,15vw,11rem);line-height:.86;font-weight:800;letter-spacing:-.04em;margin:12px 0 24px}
+h1 span{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+header p{max-width:50ch;font-size:1.2rem}
+.btn{display:inline-block;margin:24px 12px 0 0;padding:12px 26px;border-radius:99px;background:var(--play);color:#14041c;font-weight:800;text-decoration:none}
+.tape{background:var(--play);color:#14041c;transform:rotate(-2deg) scale(1.05);overflow:hidden;white-space:nowrap;font-weight:800;font-size:1.5rem;padding:10px 0}
+.tape div{display:inline-block;animation:run 24s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:96px 0 0}
+h2{font-size:clamp(2.4rem,8vw,5rem);line-height:1;letter-spacing:-.03em;color:var(--c,var(--ink))}
+section>p{color:var(--soft);margin:12px 0 28px;max-width:60ch;font-size:1.15rem}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tall{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.clip{display:flex;flex-direction:column;text-decoration:none;transition:transform .25s}
+.clip:hover{transform:translateY(-8px) rotate(-1.5deg)}
+.frame{aspect-ratio:16/9;border-radius:16px;border:1px solid var(--c);background:linear-gradient(150deg,color-mix(in srgb,var(--c) 30%,var(--panel)),var(--panel) 70%);display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:8px}
+.frame::before{content:"▶";width:52px;height:52px;border-radius:50%;background:var(--c);color:#14041c;display:grid;place-items:center}
+.tall .frame{aspect-ratio:9/16}
+.clip span{margin-top:8px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.steps div{background:var(--panel);border-radius:16px;padding:22px}
+.steps b{display:block;font-size:1.7rem;color:var(--c2)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:12px;padding:24px 0;border-top:1px solid #ffffff33}
+h3{font-size:2rem;line-height:1.2}
+footer{margin-top:96px;padding:80px 0;background:var(--c1);color:#14041c}
+footer h2{color:#14041c}
+footer a{display:inline-block;margin:24px 24px 0 0;font-weight:800;font-size:1.3rem;overflow-wrap:anywhere}
+@media(max-width:600px){.job{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){.tape div{animation:none}html{scroll-behavior:auto}.clip{transition:none}}
+:root{--bg:#040306;--panel:#0e0c14;--ink:#f1e9da;--soft:#b3ab9e;--play:#ff4b2e;--c1:#6f86ff;--c2:#ff8a3d;--c3:#f1e9da;--c4:#ff4b5c}
+header{position:relative;isolation:isolate;background:linear-gradient(150deg,#04030a 30%,#14227a 60%,#c92a22)}
+#flow{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+header .wrap{width:100%;text-shadow:0 2px 24px #000}
+#dots{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.tape{background:linear-gradient(90deg,#2338d8,#ff3b2f,#ff8a3d,#f1e9da);color:#040306}
+.btn{background:var(--ink);color:#040306}
+.frame{background:radial-gradient(ellipse at 15% 100%,#ff3b2fcc,transparent 55%),radial-gradient(ellipse at 90% 10%,#2338d8dd,transparent 60%),#07060d;border-color:#f1e9da33}
+footer{background:radial-gradient(ellipse at 10% 100%,#ff3b2f,transparent 55%),radial-gradient(ellipse at 90% 0,#2338d8,transparent 65%),#07060d;color:var(--ink)}
+footer h2{color:var(--ink)}
+
+:root{--bg:#070504;--panel:#141110;--ink:#fff;--soft:#a39b97;--play:#ff3d0a;--c1:#ff4a12;--c2:#ff7a1a;--c3:#ff4a12;--c4:#ff7a1a}
+header{background:radial-gradient(ellipse at 85% 40%,#e8340099,transparent 60%)}
+h1 span{-webkit-text-stroke:0;color:#8f8885}
+h2{color:var(--ink);font-weight:400}
+.tape{background:linear-gradient(90deg,#c51f00,#ff4a12,#ff8a1f);color:#fff}
+.btn{background:linear-gradient(90deg,#e82a00,#ff6a14);color:#fff}
+.frame{background:linear-gradient(160deg,#ff3d0a40,#141110ee 65%);border-color:#ff5a2040}
+.frame::before{color:#fff}
+.steps div,.job{background:#141110d9;border:1px solid #ff5a2030;border-radius:16px}
+.job{padding:24px;margin-bottom:14px}
+.steps b{color:#ff5a20}
+footer{position:relative;text-align:center;background:none;overflow:hidden;padding:150px 0}
+footer::before,footer::after{content:"";position:absolute;left:-20%;width:140%;height:200px;border-radius:50%;pointer-events:none}
+footer::before{top:-150px;border-bottom:3px solid #ffb066;box-shadow:0 14px 40px -8px #ff4a12}
+footer::after{bottom:-150px;border-top:3px solid #ffb066;box-shadow:0 -14px 40px -8px #ff4a12}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#ai">AI</a><a href="#ugc">UGC</a><a href="#long">Long</a><a href="#short">Short</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<canvas id="dots" aria-hidden="true"></canvas>
+<header><div class="wrap">
+<div id="tc" aria-hidden="true">00:00:00:00</div>
+<h1>Krishna <span>Raghav</span></h1>
+<p>I turn raw footage and rough ideas into videos people stop scrolling for. Video editor and graphic designer in Delhi.</p>
+<a class="btn" href="#ai">Watch my work</a><a class="btn" href="#contact">Hire me</a>
+</div></header>
+<div class="tape" aria-hidden="true"><div>Premiere Pro ✦ After Effects ✦ Photoshop ✦ Illustrator ✦ Figma ✦ Canva ✦ Premiere Pro ✦ After Effects ✦ Photoshop ✦ Illustrator ✦ Figma ✦ Canva ✦ </div><div>Premiere Pro ✦ After Effects ✦ Photoshop ✦ Illustrator ✦ Figma ✦ Canva ✦ Premiere Pro ✦ After Effects ✦ Photoshop ✦ Illustrator ✦ Figma ✦ Canva ✦ </div></div>
+<main class="wrap">
+<div id="work"></div>
+<section><h2>From idea to upload</h2><p></p><div class="steps">
+<div><b>Idea</b>Brainstorming with ChatGPT and Gemini.</div>
+<div><b>Shoot</b>Product photos and in-house video.</div>
+<div><b>Edit</b>Cuts, motion graphics and animation.</div>
+<div><b>Deliver</b>Working with marketing teams to ship on time.</div></div></section>
+<section id="experience">
+<h2>Experience</h2><p></p>
+<div class="job"><div>2024 to present</div><div><h3>Neuherbs</h3>Product photoshoots, in-house video shoots, Reels, YouTube and promotional edits, animations, logos and banners.</div></div>
+<div class="job"><div>2023 to 2024</div><div><h3>Chitrakala Studios</h3>Instagram posters, motion graphics and promotional videos.</div></div>
+<div class="job"><div>2023 to 2024</div><div><h3>Mayfair Club</h3>Instagram posters, motion graphics and promotional videos.</div></div>
+<div class="job"><div>2023</div><div><h3>Freelance</h3>YouTube videos, thumbnails, logos, Reels, banners and animated content.</div></div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Let’s make your next video.</h2>
+<a href="mailto:krishnar2106@gmail.com">krishnar2106@gmail.com</a>
+<a href="tel:+918171480785">+91 81714 80785</a>
+</div></footer>
+<script>
+/* ADD YOUR VIDEOS HERE: each one is ["Title", "link"] (YouTube, Drive or Instagram) */
+const work=[
+ {id:"ai",name:"AI videos",c:"--c1",about:"Videos made with the help of AI tools.",videos:[]},
+ {id:"ugc",name:"UGC videos",c:"--c2",tall:true,about:"Creator-style videos for products and brands.",videos:[]},
+ {id:"long",name:"Long videos",c:"--c3",about:"YouTube and other long-format edits.",videos:[]},
+ {id:"short",name:"Short videos",c:"--c4",tall:true,about:"Reels, Shorts and quick promos.",videos:[]}
+];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+for(const s of work){
+ const sec=el("section");sec.id=s.id;sec.style.setProperty("--c",`var(${s.c})`);
+ const grid=el("div","grid"+(s.tall?" tall":""));
+ const list=s.videos.length?s.videos:Array(s.tall?4:3).fill(null);
+ for(const v of list){
+  const card=el(v?"a":"div","clip");
+  if(v){card.href=v[1];card.target="_blank";card.rel="noopener"}
+  card.append(el("div","frame",v?"Watch":"Video coming soon"));
+  if(v)card.append(el("span","",v[0]));
+  grid.append(card);
+ }
+ sec.append(el("h2","",s.name),el("p","",s.about),grid);
+ document.getElementById("work").append(sec);
+}
+const t0=Date.now(),tc=document.getElementById("tc"),two=n=>String(Math.floor(n)).padStart(2,"0");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{const s=(Date.now()-t0)/1000;tc.textContent=[s/3600,s/60%60,s%60,s%1*24].map(two).join(":")},80);
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+(()=>{const c=document.getElementById("dots"),x=c.getContext("2d"),N=innerWidth<700?900:1800,PI=Math.PI;
+const make=f=>Array.from({length:N},(_,i)=>f(i/N,(i*.618034)%1,i));
+const edge=(pts,u,v)=>{const s=u*pts.length,k=s|0,a=pts[k],b=pts[(k+1)%pts.length],m=s-k;return[a[0]+(b[0]-a[0])*m+(v-.5)*.08,a[1]+(b[1]-a[1])*m+(((v*7)%1)-.5)*.08,(((v*13)%1)-.5)*.35]};
+const shapes=[
+ make((u,v)=>{const y=1-2*u,r=Math.sqrt(1-y*y),a=v*2*PI;return[r*Math.cos(a),y,r*Math.sin(a)]}),
+ make((u,v)=>edge([[-.7,-1],[1,0],[-.7,1]],u,v)),
+ make((u,v)=>edge([[-.6,-1.1],[.6,-1.1],[.6,1.1],[-.6,1.1]],u,v)),
+ make((u,v,i)=>{const s=i%2?1:-1,a=u*2*PI;return[s*.65+.5*Math.cos(a)+(v-.5)*.1,.5*Math.sin(a),(v-.5)*.3]}),
+ make((u,v,i)=>{const a=u*5*PI+(i%2)*PI;return[.6*Math.cos(a),u*2.4-1.2,.6*Math.sin(a)]}),
+ make((u,v)=>[u*3-1.5,.3*Math.sin(u*9+v*6),v*2-1]),
+ make((u,v)=>{const a=u*2*PI,b=v*2*PI,r=.85+.3*Math.cos(b);return[r*Math.cos(a),r*Math.sin(a),.3*Math.sin(b)]}),
+ make((u,v)=>{const a=u*2*PI,r=1.25+(v-.5)*.35;return[r*Math.cos(a),r*Math.sin(a)*.45,(v-.5)*.4]})];
+const els=[...document.querySelectorAll("header,main section,footer")],cur=shapes[0].map(q=>q.slice());
+let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const draw=ms=>{const w=c.clientWidth,h=c.clientHeight;if(c.width!==w||c.height!==h){c.width=w;c.height=h}
+const mid=els.map(e=>{const r=e.getBoundingClientRect();return r.top+r.height/2-h/2});
+let k=0;while(k<mid.length-2&&mid[k+1]<0)k++;
+let m=Math.min(1,Math.max(0,-mid[k]/((mid[k+1]-mid[k])||1)));m=m*m*(3-2*m);
+const A=shapes[Math.min(k,7)],B=shapes[Math.min(k+1,7)];
+const side=w>800?[.22,.25,-.25,.25,-.25,0,.25,0]:[0,0,0,0,0,0,0,0];
+const ox=w/2+w*(side[k]+(side[k+1]-side[k])*m),size=Math.min(w,h)*.33;
+const ry=Math.sin(ms/3000)*.6+mx+scrollY/2500,rx=my*.6+.15,cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);
+x.clearRect(0,0,w,h);x.globalCompositeOperation="lighter";
+for(let i=0;i<N;i++){const q=cur[i];for(let d=0;d<3;d++){const t=A[i][d]+(B[i][d]-A[i][d])*m;q[d]+=(t-q[d])*(still?1:.08)}
+const X=q[0]*cy+q[2]*sy,Z=q[2]*cy-q[0]*sy,Y=q[1]*cx-Z*sx,D=q[1]*sx+Z*cx,f=3/(3+D),s=f*1.8;
+x.globalAlpha=Math.max(.15,Math.min(.85,f-.35));x.fillStyle=i%7?"#ff4a12":"#ffb066";
+x.fillRect(ox+X*f*size,h/2+Y*f*size,s,s)}
+if(!still)requestAnimationFrame(draw)};
+requestAnimationFrame(draw);if(still)addEventListener("scroll",()=>requestAnimationFrame(draw))})();
+</script>
+</body>
+</html>
